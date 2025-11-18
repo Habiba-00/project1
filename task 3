@@ -1,0 +1,15 @@
+data = "Alice:82,Bob:91,carol:74,dan:91,ellen:59"
+
+students = []
+for item in data.split(","):
+    name, grade = item.split(":")
+    students.append((name.title(), int(grade)))
+
+
+num_students = len(students)
+
+total = sum(grade for name, grade in students)
+average = round(total / num_students, 2)
+
+print(f"Valid students: {num_students}")
+print(f"Average: {average}")
